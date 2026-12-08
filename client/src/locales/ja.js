@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,8 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '発注済みの補充注文',
+    noSubmittedOrders: '送信された補充注文はまだありません。',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -125,8 +128,35 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      leadTime: 'リードタイム'
     }
+  },
+
+  // 補充発注
+  restocking: {
+    title: '補充発注',
+    description: '予測需要との差に基づき、予算内で補充注文を計画します',
+    budget: '予算',
+    selectedTotal: '選択合計',
+    remaining: '残り予算',
+    longestLeadTime: '最長リードタイム',
+    recommendations: '推奨品目',
+    table: {
+      item: '品目',
+      sku: 'SKU',
+      trend: 'トレンド',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    placeOrder: '発注する',
+    placing: '発注中...',
+    orderPlaced: '補充注文 {orderNumber} を送信しました。',
+    viewOrders: '注文を表示',
+    noRecommendations: '現在の予算で補充できる品目はありません。',
+    days: '{count}日'
   },
 
   // Finance/Spending
@@ -204,6 +234,7 @@ export default {
     shipped: '出荷済み',
     processing: '処理中',
     backordered: 'バックオーダー',
+    submitted: '送信済み',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
     adequate: '適量'
